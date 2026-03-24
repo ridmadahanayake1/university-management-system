@@ -1,0 +1,32 @@
+C:\Users\user\Desktop\Final project\Student Management System\Student Management System\bin\Debug\Student Management System.exe.config
+C:\Users\user\Desktop\Final project\Student Management System\Student Management System\bin\Debug\Student Management System.exe
+C:\Users\user\Desktop\Final project\Student Management System\Student Management System\bin\Debug\Student Management System.pdb
+C:\Users\user\Desktop\Final project\Student Management System\Student Management System\obj\Debug\Student Management System.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\Final project\Student Management System\Student Management System\obj\Debug\Student Management System.csproj.SuggestedBindingRedirects.cache
+C:\Users\user\Desktop\Final project\Student Management System\Student Management System\obj\Debug\Student_Management_System.Dashboard.resources
+C:\Users\user\Desktop\Final project\Student Management System\Student Management System\obj\Debug\Student_Management_System.Loading.resources
+C:\Users\user\Desktop\Final project\Student Management System\Student Management System\obj\Debug\Student_Management_System.Login.resources
+C:\Users\user\Desktop\Final project\Student Management System\Student Management System\obj\Debug\Student_Management_System.Manage_Department.resources
+C:\Users\user\Desktop\Final project\Student Management System\Student Management System\obj\Debug\Student_Management_System.Manage_student.resources
+C:\Users\user\Desktop\Final project\Student Management System\Student Management System\obj\Debug\Student_Management_System.Properties.Resources.resources
+C:\Users\user\Desktop\Final project\Student Management System\Student Management System\obj\Debug\Student Management System.csproj.GenerateResource.cache
+C:\Users\user\Desktop\Final project\Student Management System\Student Management System\obj\Debug\Student Management System.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\Final project\Student Management System\Student Management System\obj\Debug\Student Management System.exe
+C:\Users\user\Desktop\Final project\Student Management System\Student Management System\obj\Debug\Student Management System.pdb
+C:\Users\user\Desktop\Final project\Student Management System\Student Management System\obj\Debug\Student_Management_System.Lecturer1.resources
+C:\Users\user\Desktop\Final project(CSE)\Student Management System\Student Management System\bin\Debug\Student Management System.exe.config
+C:\Users\user\Desktop\Final project(CSE)\Student Management System\Student Management System\bin\Debug\Student Management System.exe
+C:\Users\user\Desktop\Final project(CSE)\Student Management System\Student Management System\bin\Debug\Student Management System.pdb
+C:\Users\user\Desktop\Final project(CSE)\Student Management System\Student Management System\obj\Debug\Student Management System.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\Final project(CSE)\Student Management System\Student Management System\obj\Debug\Student Management System.csproj.SuggestedBindingRedirects.cache
+C:\Users\user\Desktop\Final project(CSE)\Student Management System\Student Management System\obj\Debug\Student_Management_System.Dashboard.resources
+C:\Users\user\Desktop\Final project(CSE)\Student Management System\Student Management System\obj\Debug\Student_Management_System.Lecturer1.resources
+C:\Users\user\Desktop\Final project(CSE)\Student Management System\Student Management System\obj\Debug\Student_Management_System.Loading.resources
+C:\Users\user\Desktop\Final project(CSE)\Student Management System\Student Management System\obj\Debug\Student_Management_System.Login.resources
+C:\Users\user\Desktop\Final project(CSE)\Student Management System\Student Management System\obj\Debug\Student_Management_System.Manage_Department.resources
+C:\Users\user\Desktop\Final project(CSE)\Student Management System\Student Management System\obj\Debug\Student_Management_System.Manage_student.resources
+C:\Users\user\Desktop\Final project(CSE)\Student Management System\Student Management System\obj\Debug\Student_Management_System.Properties.Resources.resources
+C:\Users\user\Desktop\Final project(CSE)\Student Management System\Student Management System\obj\Debug\Student Management System.csproj.GenerateResource.cache
+C:\Users\user\Desktop\Final project(CSE)\Student Management System\Student Management System\obj\Debug\Student Management System.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\Final project(CSE)\Student Management System\Student Management System\obj\Debug\Student Management System.exe
+C:\Users\user\Desktop\Final project(CSE)\Student Management System\Student Management System\obj\Debug\Student Management System.pdb
